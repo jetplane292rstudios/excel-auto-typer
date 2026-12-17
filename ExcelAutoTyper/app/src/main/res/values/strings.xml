@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Excel Auto Typer</string>
+    <string name="accessibility_service_description">Types spreadsheet cell values, one character at a time, into the text field that currently has focus. It also listens for the CTRL+1, TAB and CTRL+2 shortcuts from a connected USB keyboard. It does not read or store the content of other apps.</string>
+</resources>
